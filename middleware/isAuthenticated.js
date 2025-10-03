@@ -20,4 +20,3 @@ const isAuthenticated = catchAsync(async(req,resizeBy,next)=>{
 });
 
 module.exports=isAuthenticated;
-
